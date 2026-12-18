@@ -3,13 +3,13 @@ version = 1
 
 [[package]]
 name = "opus"
-version = "1.3.0"
+version = "1.4.0"
 dependencies = [
  "wadray",
 ]
 
 [[package]]
 name = "wadray"
-version = "0.6.1"
+version = "0.7.1"
 source = "registry+https://scarbs.xyz/"
-checksum = "sha256:09bd9792f7f91b3fdfabca48e77cc141c53ccdbbcb957c28ce222eac864a92d1"
+checksum = "sha256:c16c8bfe80a12030022c32d1c9e284c29c069470b7d89ba2ca9310ba70acb5ac"
